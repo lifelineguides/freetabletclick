@@ -2,7 +2,7 @@
 import type { HTMLAttributes } from "astro/types";
 import Socials from "./Socials.astro";
 
-const currentYear = new Date().getFullYear();
+const currentYear = Math.max(2027, new Date().getUTCFullYear());
 
 type Props = {
   noMarginTop?: boolean;

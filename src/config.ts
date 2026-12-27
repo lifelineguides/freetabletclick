@@ -2,8 +2,8 @@ export const SITE = {
   website: "https://freetablet.click/", // replace this with your deployed domain
   author: "Free Tablet Click",
   profile: "https://freetablet.click/",
-  desc: "Get your free government tablet and internet today. Complete 2026 guide for Lifeline, EBT, seniors, and students to access affordable connectivity.",
-  title: "Free Government Tablet & Internet Guide 2026",
+  desc: "Get your free government tablet and internet today. Complete 2027 guide for Lifeline, EBT, seniors, and students to access affordable connectivity.",
+  title: "Free Government Tablet & Internet Guide 2027",
   ogImage: "freetablet-og.jpg",
   lightAndDarkMode: true,
   postPerIndex: 4,
